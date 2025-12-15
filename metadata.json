@@ -1,0 +1,5 @@
+{
+  "name": "ARMS Link Generator",
+  "description": "Parses Alibaba Cloud alert logs to generate ARMS tracing URLs with correct App IDs and timestamps.",
+  "requestFramePermissions": []
+}
